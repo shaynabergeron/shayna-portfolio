@@ -606,6 +606,12 @@ main {
     gap: 10px;
   }
 
+   .navbar__links--open {
+    display: flex;            /* visible only when menu is open */
+  }
+html {
+  scroll-behavior: smooth;
+}
   .section {
     padding: 80px 18px;
   }

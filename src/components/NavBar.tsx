@@ -64,7 +64,12 @@ export const NavBar: React.FC<NavBarProps> = ({
         className={`navbar__links ${isMenuOpen ? "navbar__links--open" : ""}`}
       >
         {links.map((link) => (
-          <a key={link.href} href={link.href} className="navbar__link">
+          <a
+            key={link.href}
+            href={link.href}
+            className="navbar__link"
+            onClick={() => setIsMenuOpen(false)}
+          >
             {link.label}
           </a>
         ))}
